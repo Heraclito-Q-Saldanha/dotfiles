@@ -5,7 +5,12 @@ set $menu wofi
 
 exec /usr/bin/lxpolkit
 
-output * mode 2560x1440@180.001Hz scale 1.2 bg /home/heraclito/Imagens/wallpaper/christ_in_the_desert.jpg fill
+#notebook
+output eDP-1    mode 1920x1080@59.999Hz  scale 1.0 position 0    0 bg /home/heraclito/Imagens/wallpaper/christ_in_the_desert.jpg fill
+output HDMI-A-1 mode 2560x1440@143.972Hz scale 1.2 position 1920 0 bg /home/heraclito/Imagens/wallpaper/christ_in_the_desert.jpg fill
+
+#desktop
+#output *       mode 2560x1440@180.001Hz scale 1.2 position 0    0 bg /home/heraclito/Imagens/wallpaper/christ_in_the_desert.jpg fill
 
 gaps inner 2
 gaps outer 1
